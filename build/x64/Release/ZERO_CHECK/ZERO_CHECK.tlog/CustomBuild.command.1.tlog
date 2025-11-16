@@ -1,0 +1,10 @@
+^C:\USERS\RAY\DOWNLOADS\EMOTIONFIELD\BUILD\CMAKEFILES\1C79EA2C9D64F6D4F37A185A0F9915A0\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Insiders\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Ray/Downloads/EmotionField -BC:/Users/Ray/Downloads/EmotionField/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Ray/Downloads/EmotionField/build/EmotionField.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

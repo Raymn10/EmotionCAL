@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Ray/Downloads/EmotionField/build/cmake_install.cmake",
+		"C:/Users/Ray/Downloads/EmotionField/build/cinder_build_root/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

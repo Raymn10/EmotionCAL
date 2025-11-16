@@ -1,0 +1,9 @@
+# CMake generation dependency list for this directory.
+C:/Users/Ray/Downloads/Cinder/CMakeLists.txt
+C:/Users/Ray/Downloads/Cinder/proj/cmake/configure.cmake
+C:/Users/Ray/Downloads/Cinder/proj/cmake/libcinder_configure.cmake
+C:/Users/Ray/Downloads/Cinder/proj/cmake/libcinder_source_files.cmake
+C:/Users/Ray/Downloads/Cinder/proj/cmake/libcinder_target.cmake
+C:/Users/Ray/Downloads/Cinder/proj/cmake/modules/cinderConfig.buildtree.cmake.in
+C:/Users/Ray/Downloads/Cinder/proj/cmake/platform_msw.cmake
+C:/Users/Ray/Downloads/Cinder/proj/cmake/utilities.cmake
