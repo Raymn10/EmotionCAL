@@ -1,0 +1,859 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Area.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\BandedMatrix.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Base64.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\BSpline.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\BSplineFit.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Buffer.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Camera.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CameraUi.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CanvasUi.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Channel.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CinderAssert.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CinderMath.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Clipboard.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Color.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\DataSource.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\DataTarget.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Display.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Exception.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\FileWatcher.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Font.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Frustum.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\GeomIo.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageFileTinyExr.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageIo.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageSourceFileRadiance.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageSourceFileStbImage.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageTargetFileStbImage.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageSourceFileQoi.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageTargetFileQoi.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Json.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Log.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Matrix.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\MediaTime.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ObjLoader.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Path2d.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Perlin.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Plane.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\PolyLine.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Rand.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Ray.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Rect.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Shape2d.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Signals.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Sphere.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Stream.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Surface.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\System.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Text.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Timeline.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\TimelineItem.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Timer.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Triangulate.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\TriMesh.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Tween.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Unicode.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Url.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Utilities.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Xml.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Capture.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\Serial.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\AppBase.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\KeyEvent.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\Platform.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\Renderer.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\RendererGl.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\Window.cpp">
+      <Filter>cinder\app</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\ChannelRouterNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Context.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\DelayNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Device.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\FileOggVorbis.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\FilterNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\GenNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\InputNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Node.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\NodeMath.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\MonitorNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\OutputNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\PanNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Param.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\SamplePlayerNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\SampleRecorderNode.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Source.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Target.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Utilities.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\Voice.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\WaveTable.cpp">
+      <Filter>cinder\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\Biquad.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\Converter.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\Dsp.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\Fft.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Batch.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\BufferObj.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\BufferTexture.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\ConstantConversions.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Context.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\draw.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Environment.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\EnvironmentCore.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\EnvironmentEs.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Fbo.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\GlslProg.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Pbo.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Query.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\scoped.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Sampler.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Shader.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\ShaderPreprocessor.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Sync.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Texture.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\TextureFont.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\TextureFormatParsers.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\TransformFeedbackObj.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Ubo.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Vao.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\VaoImplCore.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\VaoImplEs.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\VaoImplSoftware.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\Vbo.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\VboMesh.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\wrapper.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\gl\nv\Multicast.cpp">
+      <Filter>cinder\gl</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Blend.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Blur.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Checkerboard.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Fill.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Grayscale.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Premultiply.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Threshold.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\EdgeDetect.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Flip.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Hdr.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Resize.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ip\Trim.cpp">
+      <Filter>cinder\ip</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\svg\Svg.cpp">
+      <Filter>cinder\svg</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\glad\glad.c">
+      <Filter>thirdparty\glad</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\jsoncpp\jsoncpp.cpp">
+      <Filter>thirdparty\jsoncpp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\linebreak\linebreak.c">
+      <Filter>thirdparty\linebreak</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\linebreak\linebreakdata.c">
+      <Filter>thirdparty\linebreak</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\linebreak\linebreakdef.c">
+      <Filter>thirdparty\linebreak</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\bucketalloc.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\dict.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\geom.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\mesh.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\priorityq.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\sweep.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\libtess2\tess.c">
+      <Filter>thirdparty\libtess</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageSourcePng.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CinderImGui.cpp">
+      <Filter>cinder</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_demo.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_draw.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_freetype.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_impl_opengl3.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_stdlib.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_tables.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\imgui\imgui_widgets.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\bdf\bdf.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\cff\cff.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\pcf\pcf.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\pfr\pfr.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\sfnt\sfnt.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\truetype\truetype.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\type1\type1.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\type42\type42.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\winfonts\winfnt.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftbase.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftbbox.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftbdf.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftbitmap.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftcid.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftdebug.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftfstype.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftgasp.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftglyph.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftgxval.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftinit.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftmm.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftotval.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftpatent.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftpfr.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftstroke.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftsynth.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftsystem.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\fttype1.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\base\ftwinfnt.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\raster\raster.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\raster\rastpic.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\smooth\smooth.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\autofit\autofit.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\bzip2\ftbzip2.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\cache\ftcache.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\gzip\ftgzip.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\lzw\ftlzw.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\gxvalid\gxvalid.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\otvalid\otvalid.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\psaux\psaux.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\pshinter\pshinter.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\psnames\psnames.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\cid\type1cid.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\freetype\bdf\bdflib.c">
+      <Filter>thirdparty\freetype</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\adler32.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\compress.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\crc32.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\deflate.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\gzclose.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\gzlib.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\gzread.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\gzwrite.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\infback.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\inffast.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\inflate.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\inftrees.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\trees.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\uncompr.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\zlib\zutil.c">
+      <Filter>thirdparty\zlib</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\r8brain\r8bbase.cpp">
+      <Filter>thirdparty\r8brain</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\ogg\bitwise.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\ogg\framing.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\analysis.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\bitrate.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\block.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\codebook.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\envelope.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\floor0.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\floor1.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\info.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\lookup.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\lpc.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\lsp.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\mapping0.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\mdct.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\psy.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\registry.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\res0.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\sharedbook.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\smallft.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\synthesis.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\vorbisenc.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\vorbisfile.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\oggvorbis\vorbis\window.c">
+      <Filter>thirdparty\oggvorbis</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\CaptureImplDirectShow.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\msw\CinderMsw.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\msw\CinderMswGdiPlus.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\msw\StackWalker.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageSourceFileWic.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\ImageTargetFileWic.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\UrlImplWinInet.cpp">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\glad\glad_wgl.c">
+      <Filter>cinder\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\AppScreenSaver.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\AppImplMsw.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\AppImplMswBasic.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\AppImplMswScreenSaver.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\AppMsw.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\PlatformMsw.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\RendererImpl2dGdi.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\app\msw\RendererImplGlMsw.cpp">
+      <Filter>cinder\app\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\msw\ContextWasapi.cpp">
+      <Filter>cinder\audio\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\msw\DeviceManagerWasapi.cpp">
+      <Filter>cinder\audio\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\msw\FileMediaFoundation.cpp">
+      <Filter>cinder\audio\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\msw\MswUtil.cpp">
+      <Filter>cinder\audio\msw</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\ooura\fftsg.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Ray\Downloads\Cinder\src\cinder\audio\dsp\ConverterR8brain.cpp">
+      <Filter>cinder\audio\dsp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Ray\Downloads\Cinder\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="cinder">
+      <UniqueIdentifier>{6D33B0E4-8677-3072-B705-D09657423982}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\app">
+      <UniqueIdentifier>{CD0C6001-9258-330C-950C-9451B267CCFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\app\msw">
+      <UniqueIdentifier>{61301EA7-0EE5-3CB3-B725-2BFDBE8A00C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\audio">
+      <UniqueIdentifier>{9890E8A1-913A-39FD-BE90-24E108D55D80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\audio\dsp">
+      <UniqueIdentifier>{1651EEC5-232E-3467-A2BF-8786E9C7881E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\audio\msw">
+      <UniqueIdentifier>{6CE082A8-C860-3563-930E-C235B2EC2EBC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\gl">
+      <UniqueIdentifier>{C2C6571A-F2CC-37AE-BA66-0329F9447E94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\ip">
+      <UniqueIdentifier>{79C6252C-B50B-3D52-B385-B98208A05D46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\msw">
+      <UniqueIdentifier>{899939B4-49C8-3FD8-8199-D98A1A8313C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cinder\svg">
+      <UniqueIdentifier>{2FCB6452-84BA-3F40-8FF1-D63F6ECDFB1B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty">
+      <UniqueIdentifier>{23E684F3-8015-3F3A-ADFE-4A5B1A61061B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\freetype">
+      <UniqueIdentifier>{2B97A858-D498-399D-B031-C306EA1947AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\glad">
+      <UniqueIdentifier>{CFDA57AA-C233-37F4-B1AA-6AABF6935DC4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui">
+      <UniqueIdentifier>{917104C0-5943-3D57-B76A-7370A234726C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\jsoncpp">
+      <UniqueIdentifier>{A3852657-85F8-3313-ACD7-94C4B5D81F8D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\libtess">
+      <UniqueIdentifier>{F2C4B355-AA6E-36C5-82C8-A3B5748EC2FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\linebreak">
+      <UniqueIdentifier>{BFF213CD-AD90-36BE-A7EE-A6D36AAFF9E0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\oggvorbis">
+      <UniqueIdentifier>{67A280F7-321B-3D1C-ABF7-076442B1CEEB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\r8brain">
+      <UniqueIdentifier>{64723AFC-5D02-3762-9BBB-3075CD728F55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\zlib">
+      <UniqueIdentifier>{DC441174-B8F0-3166-A317-8E0B352ABD96}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
